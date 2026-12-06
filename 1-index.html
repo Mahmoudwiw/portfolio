@@ -1,0 +1,2146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahmoud Khalil | Data Analyst Portfolio</title>
+  <meta name="description" content="Portfolio of Mahmoud Khalil, skilled in financial analysis, Excel, Power BI, SQL, and data-driven decision-making.">
+  <meta name="keywords" content="Mahmoud Khalil, Financial Analysis, Data Analysis, Power BI, SQL, Excel, Odoo, ERP, Portfolio">
+
+  <!-- Force dark mode meta for iOS Safari -->
+  <meta name="theme-color" content="#0b1220" />
+
+  <!-- Link previews (LinkedIn, WhatsApp, X) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mahmoud Khalil" />
+  <meta property="og:title" content="Mahmoud Khalil | Data Analyst Portfolio" />
+  <meta property="og:description" content="Accounting and data analysis: Excel and Power BI dashboards, SQL, and an Odoo 19 ERP project for a pharmaceutical distributor." />
+  <meta property="og:url" content="https://mahmoudwiw.github.io/portfolio/" />
+  <meta property="og:image" content="https://mahmoudwiw.github.io/portfolio/img/pharma-bridge.webp" />
+  <meta property="og:image:alt" content="Pharma Bridge, an Odoo 19 ERP project by Mahmoud Khalil" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mahmoud Khalil | Data Analyst Portfolio" />
+  <meta name="twitter:description" content="Excel and Power BI dashboards, SQL, and an Odoo 19 ERP project, with the numbers behind each one." />
+  <meta name="twitter:image" content="https://mahmoudwiw.github.io/portfolio/img/pharma-bridge.webp" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Ctext x='32' y='44' font-family='Inter,Arial,sans-serif' font-size='26' font-weight='700' fill='%2314b8a6' text-anchor='middle'%3EMK%3C/text%3E%3C/svg%3E" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mahmoud Khalil",
+    "url": "https://mahmoudwiw.github.io/portfolio/",
+    "jobTitle": "Data Analyst",
+    "email": "mailto:Mahmoud.a.elmetwally@gmail.com",
+    "address": { "@type": "PostalAddress", "addressCountry": "EG" },
+    "sameAs": [
+      "https://www.linkedin.com/in/mahmoud-khalill",
+      "https://github.com/Mahmoudwiw"
+    ],
+    "knowsAbout": ["Excel", "Power BI", "SQL", "Python", "Financial Analysis", "Odoo ERP", "Data Visualization"]
+  }
+  </script>
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="color-scheme" content="dark light">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    :root{
+      --ink:#e5e7eb;
+      --muted:#94a3b8;
+      --brand:#0f172a;
+      --brand-2:#3b82f6;
+      --accent:#14b8a6;
+      --accent-2:#06b6d4;
+      --accent-3:#8b5cf6;
+      --warning:#f59e0b;
+      --success:#10b981;
+      --bg-1:#0b1220;
+      --bg-2:#111827;
+      --bg-3:#1e293b;
+      --panel:rgba(255,255,255,.06);
+      --panel-strong:rgba(255,255,255,.1);
+      --border:rgba(255,255,255,.12);
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+      --shadow-strong:0 25px 60px rgba(0,0,0,.5);
+      --glow:0 0 20px rgba(20,184,166,.3);
+      --radius:16px;
+      --speed:300ms;
+    }
+    
+    *{box-sizing:border-box;margin:0;padding:0}
+    
+    body{
+      font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+      color:var(--ink);
+      line-height:1.6;
+      background:linear-gradient(135deg, var(--bg-1) 0%, var(--bg-2) 50%, var(--bg-3) 100%);
+      overflow-x:hidden;
+      position:relative;
+    }
+
+    /* Animated Background */
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: 
+        radial-gradient(600px 600px at 20% 80%, rgba(20,184,166,0.1) 0%, transparent 50%),
+        radial-gradient(800px 800px at 80% 20%, rgba(59,130,246,0.1) 0%, transparent 50%),
+        radial-gradient(400px 400px at 40% 40%, rgba(139,92,246,0.1) 0%, transparent 50%);
+      animation: backgroundShift 20s ease-in-out infinite;
+      z-index: -1;
+    }
+
+    @keyframes backgroundShift {
+      0%, 100% { transform: translateX(0) translateY(0) rotate(0deg) }
+      25% { transform: translateX(50px) translateY(-30px) rotate(1deg) }
+      50% { transform: translateX(-30px) translateY(50px) rotate(-1deg) }
+      75% { transform: translateX(30px) translateY(30px) rotate(0.5deg) }
+    }
+
+    /* Floating Data Elements */
+    .data-float {
+      position: fixed;
+      z-index: 1;
+      opacity: 0.3;
+      animation: float 15s ease-in-out infinite;
+      font-size: 12px;
+      color: var(--accent);
+      pointer-events: none;
+      font-weight: 500;
+      background: rgba(20,184,166,0.1);
+      padding: 8px 12px;
+      border-radius: 8px;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(20,184,166,0.2);
+    }
+
+    .data-float:nth-child(1) { top: 10%; left: 5%; animation-delay: 0s; }
+    .data-float:nth-child(2) { top: 30%; right: 10%; animation-delay: -3s; }
+    .data-float:nth-child(3) { bottom: 20%; left: 15%; animation-delay: -6s; }
+    .data-float:nth-child(4) { bottom: 40%; right: 5%; animation-delay: -9s; }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px) rotate(0deg); opacity: 0.2; }
+      25% { transform: translateY(-20px) rotate(2deg); opacity: 0.4; }
+      50% { transform: translateY(-40px) rotate(-2deg); opacity: 0.6; }
+      75% { transform: translateY(-20px) rotate(1deg); opacity: 0.4; }
+    }
+    
+    .container{
+      max-width:1200px;
+      margin:0 auto;
+      padding:0 20px;
+      position: relative;
+      z-index: 2;
+    }
+    
+    .reveal{opacity:0;transform:translateY(50px) scale(0.95);transition:all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94)}
+    .reveal.in{opacity:1;transform:translateY(0) scale(1)}
+    
+    /* Enhanced Header */
+    header{
+      padding:80px 20px 60px;
+      text-align:center;
+      background:
+        linear-gradient(135deg, rgba(20,184,166,0.1) 0%, rgba(59,130,246,0.1) 100%),
+        radial-gradient(1200px 500px at 50% -20%, #1f3a8a 0%, rgba(31,58,138,.4) 50%, transparent 70%), 
+        linear-gradient(160deg,#0b1328 0%,#0a1a2f 70%,#08121f 100%);
+      box-shadow:var(--shadow-strong);
+      position:relative;
+      overflow:hidden;
+      border-bottom: 2px solid var(--border);
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: 
+        conic-gradient(from 0deg at 50% 50%, 
+          transparent 0deg, 
+          rgba(20,184,166,0.1) 60deg, 
+          transparent 120deg, 
+          rgba(59,130,246,0.1) 180deg, 
+          transparent 240deg, 
+          rgba(139,92,246,0.1) 300deg, 
+          transparent 360deg);
+      animation: rotate 30s linear infinite;
+      opacity: 0.5;
+    }
+
+    @keyframes rotate { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    
+    header h1{
+      font-size:3.2rem;
+      margin:0 0 16px;
+      font-weight:800;
+      color:#fff;
+      line-height:1.1;
+      background:linear-gradient(135deg, #fff 0%, #e0f2fe 50%, #99f6e4 100%);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      background-clip:text;
+      animation: textGlow 3s ease-in-out infinite alternate;
+      position: relative;
+      z-index: 2;
+    }
+
+    @keyframes textGlow {
+      0% { text-shadow: 0 0 20px rgba(255,255,255,0.3); }
+      100% { text-shadow: 0 0 30px rgba(255,255,255,0.6), 0 0 40px rgba(20,184,166,0.3); }
+    }
+    
+    .usp{
+      font-size:1.2rem;
+      color:#99f6e4;
+      margin-top:20px;
+      line-height:1.6;
+      position: relative;
+      z-index: 2;
+      animation: pulse 2s ease-in-out infinite;
+      max-width:700px;
+      margin-left:auto;
+      margin-right:auto;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 0.8; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.02); }
+    }
+    
+    .header-badges{
+      margin-top:32px;
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+      justify-content:center;
+      position: relative;
+      z-index: 2;
+    }
+    
+    .badge{
+      background:var(--panel-strong);
+      border:1px solid var(--border);
+      padding:12px 18px;
+      border-radius:999px;
+      font-size:.9rem;
+      color:#e0f2fe;
+      display:flex;
+      align-items:center;
+      gap:8px;
+      transition:all .4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      position:relative;
+      overflow:hidden;
+      backdrop-filter: blur(10px);
+    }
+
+    .badge::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+      transition: left 0.5s;
+    }
+
+    .badge:hover::before {
+      left: 100%;
+    }
+    
+    .badge i{color:var(--accent); font-size: 1rem;}
+    .badge:hover{
+      transform:translateY(-8px) scale(1.1);
+      background:rgba(20,184,166,.25);
+      box-shadow: var(--glow);
+      border-color: var(--accent);
+    }
+
+    .badge:nth-child(1):hover { background: rgba(20,184,166,.25); }
+    .badge:nth-child(2):hover { background: rgba(59,130,246,.25); }
+    .badge:nth-child(3):hover { background: rgba(139,92,246,.25); }
+
+    /* Data Visualization in Header */
+    .data-viz-header {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      width: 120px;
+      height: 80px;
+      opacity: 0.3;
+      z-index: 1;
+    }
+
+    .mini-chart {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: flex-end;
+      gap: 3px;
+      justify-content: center;
+    }
+
+    .bar {
+      background: linear-gradient(to top, var(--accent), var(--accent-2));
+      width: 8px;
+      border-radius: 2px;
+      animation: barGrow 3s ease-in-out infinite;
+    }
+
+    .bar:nth-child(1) { height: 20%; animation-delay: 0s; }
+    .bar:nth-child(2) { height: 60%; animation-delay: 0.2s; }
+    .bar:nth-child(3) { height: 40%; animation-delay: 0.4s; }
+    .bar:nth-child(4) { height: 80%; animation-delay: 0.6s; }
+    .bar:nth-child(5) { height: 50%; animation-delay: 0.8s; }
+    .bar:nth-child(6) { height: 70%; animation-delay: 1s; }
+
+    @keyframes barGrow {
+      0%, 100% { transform: scaleY(1); opacity: 0.7; }
+      50% { transform: scaleY(1.3); opacity: 1; }
+    }
+    
+    /* Enhanced Navigation */
+    nav{
+      position:sticky;
+      top:0;
+      z-index:100;
+      background:rgba(8,14,24,.92);
+      backdrop-filter:saturate(140%) blur(20px);
+      border-bottom:1px solid var(--border);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    }
+    
+    .nav-wrap{
+      max-width:1200px;
+      margin:auto;
+      display:flex;
+      gap:4px;
+      justify-content:center;
+      flex-wrap:wrap;
+      padding:12px;
+    }
+    
+    nav a{
+      color:#e2e8f0;
+      text-decoration:none;
+      padding:14px 20px;
+      font-weight:600;
+      transition:all .4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      border-radius:12px;
+      font-size:.9rem;
+      white-space:nowrap;
+      position:relative;
+      overflow:hidden;
+    }
+
+    nav a::before {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      width: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      transition: all 0.3s ease;
+      transform: translateX(-50%);
+    }
+
+    nav a:hover::before {
+      width: 80%;
+    }
+    
+    nav a:hover{
+      background:rgba(59,130,246,.15);
+      transform:translateY(-4px) scale(1.05);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+      color: #fff;
+    }
+    
+    /* Sections with enhanced styling */
+    section{padding:80px 0; position: relative;}
+    
+    h2{
+      text-align:center;
+      font-size:2.2rem;
+      margin-bottom:48px;
+      color:#dbeafe;
+      font-weight: 700;
+      position: relative;
+    }
+    
+    h2 span{
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-2) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      position: relative;
+      padding-bottom: 8px;
+    }
+
+    h2 span::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      border-radius: 2px;
+      animation: underlineGlow 2s ease-in-out infinite;
+    }
+
+    @keyframes underlineGlow {
+      0%, 100% { box-shadow: 0 0 10px var(--accent); width: 60px; }
+      50% { box-shadow: 0 0 20px var(--accent), 0 0 30px var(--accent-2); width: 80px; }
+    }
+    
+    /* Enhanced Grid */
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+      gap:24px;
+      margin:0 auto;
+      max-width:1200px;
+    }
+    
+    .card{
+      background:var(--panel);
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      padding:28px;
+      box-shadow:var(--shadow);
+      transition:all .5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      position:relative;
+      overflow:hidden;
+      backdrop-filter: blur(10px);
+    }
+
+    .card::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: conic-gradient(from 0deg, transparent 0deg, var(--accent) 360deg);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      animation: cardRotate 4s linear infinite;
+    }
+
+    @keyframes cardRotate {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .card:hover::before {
+      opacity: 0.1;
+    }
+
+    .card::after {
+      content: '';
+      position: absolute;
+      inset: 1px;
+      background: var(--panel);
+      border-radius: calc(var(--radius) - 1px);
+      z-index: 1;
+    }
+
+    .card > * {
+      position: relative;
+      z-index: 2;
+    }
+    
+    .card:hover{
+      transform:translateY(-12px) rotateX(5deg) scale(1.02);
+      box-shadow:var(--shadow-strong), var(--glow);
+      background:var(--panel-strong);
+      border-color: rgba(20,184,166,0.3);
+    }
+    
+    .card h3{
+      font-size:1.2rem;
+      margin-bottom:16px;
+      color:#bfdbfe;
+      line-height:1.3;
+      font-weight: 700;
+    }
+    
+    .card p{
+      color:var(--muted);
+      line-height:1.6;
+      font-size:.95rem;
+    }
+
+    /* Enhanced Skills Cards with Progress Bars */
+    .skill-card {
+      position: relative;
+    }
+
+    .skill-progress {
+      margin-top: 16px;
+      height: 6px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 3px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .skill-progress::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      border-radius: 3px;
+      transition: width 2s ease-out;
+      width: 0;
+    }
+
+    .card:hover .skill-progress::before {
+      animation: fillProgress 2s ease-out forwards;
+    }
+
+    .skill-card[data-skill="90"] .card:hover .skill-progress::before { width: 90%; }
+    .skill-card[data-skill="85"] .card:hover .skill-progress::before { width: 85%; }
+    .skill-card[data-skill="80"] .card:hover .skill-progress::before { width: 80%; }
+    .skill-card[data-skill="75"] .card:hover .skill-progress::before { width: 75%; }
+    .skill-card[data-skill="70"] .card:hover .skill-progress::before { width: 70%; }
+    .skill-card[data-skill="65"] .card:hover .skill-progress::before { width: 65%; }
+
+    @keyframes fillProgress {
+      from { width: 0; }
+    }
+
+    /* Interactive Data Visualization Elements */
+    .data-point {
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      background: var(--accent);
+      border-radius: 50%;
+      animation: dataPoint 3s ease-in-out infinite;
+    }
+
+    .data-point:nth-child(odd) {
+      animation-delay: 1.5s;
+      background: var(--accent-2);
+    }
+
+    @keyframes dataPoint {
+      0%, 100% { transform: scale(1); opacity: 0.6; }
+      50% { transform: scale(1.5); opacity: 1; box-shadow: 0 0 15px currentColor; }
+    }
+
+    /* Enhanced Tags */
+    .pill{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      margin-top:20px;
+    }
+    
+    .tag{
+      background:rgba(20,184,166,.15);
+      border:1px solid rgba(20,184,166,.35);
+      color:#99f6e4;
+      padding:8px 14px;
+      border-radius:999px;
+      font-size:.8rem;
+      white-space:nowrap;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+      font-weight: 500;
+    }
+
+    .tag::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 0;
+      height: 0;
+      background: rgba(255,255,255,0.2);
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+      transition: all 0.3s ease;
+    }
+
+    .tag:hover::before {
+      width: 100px;
+      height: 100px;
+    }
+
+    .tag:hover {
+      transform: scale(1.1);
+      box-shadow: 0 4px 15px rgba(20,184,166,0.3);
+    }
+    
+    .tag.excel{background:rgba(0,128,0,0.15);border-color:rgba(0,128,0,0.35); color: #86efac;}
+    .tag.powerbi{background:rgba(255,193,7,0.15);border-color:rgba(255,193,7,0.35); color: #fde047;}
+    .tag.sql{background:rgba(59,130,246,0.15);border-color:rgba(59,130,246,0.35); color: #93c5fd;}
+    .tag.data-viz{background:rgba(156,39,176,0.15);border-color:rgba(156,39,176,0.35); color: #d8b4fe;}
+
+    /* Enhanced Buttons */
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding:16px 24px;
+      border-radius:14px;
+      border:2px solid transparent;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color:#fff;
+      text-decoration:none;
+      font-weight:700;
+      transition:all .4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      font-size:.95rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 0;
+      height: 0;
+      background: rgba(255,255,255,0.2);
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+      transition: all 0.4s ease;
+    }
+
+    .btn:hover::before {
+      width: 300px;
+      height: 300px;
+    }
+    
+    .btn:hover{
+      transform:translateY(-4px) scale(1.05);
+      box-shadow: 0 15px 35px rgba(20,184,166,0.4);
+      background: linear-gradient(135deg, var(--accent-2), var(--accent-3));
+    }
+
+    /* Projects with real screenshots */
+    .project-card {
+      position: relative;
+      overflow: hidden;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-shot {
+      margin: 0;
+      aspect-ratio: 16 / 9;
+      background: #0b1220;
+      border-bottom: 1px solid var(--border);
+      overflow: hidden;
+    }
+
+    .project-shot img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      transition: transform .6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+
+    .project-card:hover .project-shot img {
+      transform: scale(1.03);
+    }
+
+    .project-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      padding: 16px 24px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      min-height: 66px;
+      align-items: start;
+    }
+
+    .project-stats div {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .project-stats strong {
+      font-size: .98rem;
+      color: var(--accent);
+      letter-spacing: .2px;
+    }
+
+    .project-stats span {
+      font-size: .7rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: .4px;
+      line-height: 1.3;
+    }
+
+    .project-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      flex: 1;
+    }
+
+    .project-body h3,
+    .project-body p {
+      margin: 0;
+    }
+
+    .project-body .pill {
+      margin-top: auto;
+      margin-left: -24px;
+      margin-right: -24px;
+      padding: 14px 24px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .project-body h3 i {
+      color: var(--accent);
+      margin-right: 6px;
+    }
+
+    .project-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: auto;
+      padding-top: 6px;
+    }
+
+    .project-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--panel);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: .85rem;
+      font-weight: 600;
+      transition: all .3s ease;
+    }
+
+    .project-link:hover {
+      background: var(--accent);
+      color: #04121a;
+      transform: translateY(-2px);
+    }
+
+    /* Enhanced Education Card */
+    .education-card {
+      position: relative;
+      text-align: center;
+      background: linear-gradient(135deg, var(--panel) 0%, rgba(20,184,166,0.05) 100%);
+      border: 2px solid var(--border);
+    }
+
+    .education-card::before {
+      content: '';
+      position: absolute;
+      top: -2px;
+      left: -2px;
+      right: -2px;
+      bottom: -2px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2), var(--accent-3));
+      border-radius: var(--radius);
+      z-index: -1;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .education-card:hover::before {
+      opacity: 0.3;
+    }
+
+    .education-icon {
+      width: 80px;
+      height: 80px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      position: relative;
+      z-index: 2;
+      box-shadow: 0 10px 30px rgba(20,184,166,0.3);
+      animation: educationPulse 3s ease-in-out infinite;
+    }
+
+    @keyframes educationPulse {
+      0%, 100% { transform: scale(1); box-shadow: 0 10px 30px rgba(20,184,166,0.3); }
+      50% { transform: scale(1.05); box-shadow: 0 15px 40px rgba(20,184,166,0.5); }
+    }
+
+    .education-icon i {
+      font-size: 2rem;
+      color: #fff;
+    }
+
+    .education-card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 8px;
+      color: #bfdbfe;
+      font-weight: 700;
+    }
+
+    .university {
+      font-size: 1.1rem;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .degree {
+      font-size: 1rem;
+      color: var(--accent-2);
+      font-weight: 500;
+      margin-bottom: 16px;
+      font-style: italic;
+    }
+
+    .education-decoration {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      width: 40px;
+      height: 40px;
+      background: linear-gradient(45deg, var(--accent-3), var(--accent-2));
+      border-radius: 8px;
+      opacity: 0.1;
+      transform: rotate(15deg);
+      transition: all 0.3s ease;
+    }
+
+    .education-card:hover .education-decoration {
+      transform: rotate(25deg) scale(1.1);
+      opacity: 0.2;
+    }
+
+    /* Enhanced List Layout */
+    .list{
+      display:grid;
+      gap:24px;
+      max-width:1000px;
+      margin:auto;
+    }
+    
+    .item{
+      background:var(--panel);
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      padding:28px;
+      box-shadow:var(--shadow);
+      transition:all .4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .item::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      transition: left 0.4s ease;
+    }
+
+    .item:hover::before {
+      left: 0;
+    }
+    
+    .item:hover{
+      transform:translateY(-8px) scale(1.02);
+      background:var(--panel-strong);
+      box-shadow: var(--shadow-strong);
+      border-color: rgba(20,184,166,0.3);
+    }
+    
+    .item h3{
+      margin:0 0 10px;
+      color:#bfdbfe;
+      font-size:1.2rem;
+      font-weight: 700;
+    }
+    
+    .item .meta{
+      font-size:.9rem;
+      color:var(--accent);
+      margin-bottom:16px;
+      font-weight:700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    
+    .item ul{
+      margin-left:20px;
+      color:var(--muted);
+    }
+    
+    .item ul li{
+      margin-bottom:8px;
+      line-height:1.6;
+      position: relative;
+    }
+
+    .item ul li::before {
+      content: '▸';
+      position: absolute;
+      left: -15px;
+      color: var(--accent);
+      font-weight: bold;
+    }
+    
+    /* About Section Enhancement */
+    #about p{
+      max-width:900px;
+      margin:auto;
+      text-align:center;
+      line-height:1.8;
+      font-size:1.05rem;
+      color:var(--ink);
+      position: relative;
+      background: linear-gradient(135deg, rgba(255,255,255,0.05) 0%, rgba(20,184,166,0.05) 100%);
+      padding: 40px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    #about p::before {
+      content: '"';
+      position: absolute;
+      top: -10px;
+      left: 10px;
+      font-size: 4rem;
+      color: var(--accent);
+      opacity: 0.3;
+      font-family: serif;
+    }
+
+    #about p::after {
+      content: '"';
+      position: absolute;
+      bottom: -30px;
+      right: 10px;
+      font-size: 4rem;
+      color: var(--accent);
+      opacity: 0.3;
+      font-family: serif;
+    }
+    
+    /* Contact Section Enhancement */
+    .contact-buttons{
+      display:flex;
+      gap:20px;
+      justify-content:center;
+      flex-wrap:wrap;
+      margin-top:32px;
+    }
+
+    /* Contact Section with animated background */
+    #contact {
+      background: linear-gradient(135deg, rgba(20,184,166,0.05) 0%, rgba(59,130,246,0.05) 100%);
+      border-top: 1px solid var(--border);
+      position: relative;
+    }
+
+    #contact::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: 
+        radial-gradient(circle at 20% 20%, rgba(20,184,166,0.1) 0%, transparent 40%),
+        radial-gradient(circle at 80% 80%, rgba(59,130,246,0.1) 0%, transparent 40%);
+      animation: contactGlow 6s ease-in-out infinite;
+      z-index: 1;
+    }
+
+    @keyframes contactGlow {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.6; }
+    }
+
+    #contact .container {
+      position: relative;
+      z-index: 2;
+    }
+    
+    /* Back to Top Enhanced */
+    #backToTop{
+      position:fixed;
+      bottom:24px;
+      right:24px;
+      display:none;
+      background:linear-gradient(135deg, var(--accent), var(--accent-2));
+      color:#fff;
+      border:none;
+      padding:16px 18px;
+      border-radius:50%;
+      cursor:pointer;
+      z-index:60;
+      box-shadow:var(--shadow-strong);
+      transition:all .4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      overflow: hidden;
+    }
+
+    #backToTop::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 0;
+      height: 0;
+      background: rgba(255,255,255,0.3);
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+      transition: all 0.3s ease;
+    }
+
+    #backToTop:hover::before {
+      width: 100px;
+      height: 100px;
+    }
+    
+    #backToTop:hover{
+      transform:translateY(-4px) scale(1.15) rotate(5deg);
+      box-shadow: 0 20px 40px rgba(20,184,166,0.4);
+    }
+
+    /* Enhanced certifications with icons */
+    .cert-card {
+      position: relative;
+    }
+
+    .cert-icon {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      width: 40px;
+      height: 40px;
+      background: linear-gradient(45deg, var(--accent), var(--accent-2));
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.2rem;
+    }
+
+    /* Loading Animation */
+    .loading-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: var(--bg-1);
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.5s ease;
+    }
+
+    .loading-spinner {
+      width: 60px;
+      height: 60px;
+      border: 3px solid rgba(20,184,166,0.3);
+      border-top: 3px solid var(--accent);
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    /* Footer Enhancement */
+    footer{
+      background:linear-gradient(135deg, #0a1322, #0f172a);
+      color:#cbd5e1;
+      text-align:center;
+      padding:40px 20px;
+      font-size:.9rem;
+      border-top:1px solid var(--border);
+      position: relative;
+      overflow: hidden;
+    }
+
+    footer::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--accent), transparent);
+      animation: footerGlow 3s ease-in-out infinite;
+    }
+
+    @keyframes footerGlow {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 1; }
+    }
+
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.3s ease;
+      font-weight: 500;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+    }
+
+    .footer-social {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .footer-social a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      background: var(--panel);
+      border-radius: 50%;
+      color: var(--muted);
+      transition: all 0.3s ease;
+      border: 1px solid var(--border);
+    }
+
+    .footer-social a:hover {
+      background: var(--accent);
+      color: white;
+      transform: translateY(-3px);
+      box-shadow: 0 5px 15px rgba(20,184,166,0.3);
+    }
+    
+    /* Mobile Optimizations */
+    @media (max-width: 768px) {
+      header{padding:50px 16px 40px}
+      header h1{font-size:2.4rem}
+      .usp{font-size:1rem}
+      .header-badges{gap:8px; flex-direction: column; align-items: center;}
+      .badge{padding:10px 16px;font-size:.85rem}
+      nav a{padding:12px 16px;font-size:.85rem}
+      h2{font-size:1.8rem;margin-bottom:32px}
+      section{padding:50px 0}
+      .grid{grid-template-columns:1fr;gap:18px}
+      .card{padding:24px}
+      .list{grid-template-columns:1fr}
+      #about p{font-size:.95rem;line-height:1.7; padding: 30px 20px;}
+      .contact-buttons{flex-direction:column;align-items:center}
+      .btn{padding:16px 24px;width:100%;max-width:280px;justify-content:center}
+      #backToTop{bottom:20px;right:20px;padding:14px 16px}
+      .data-viz-header{display: none}
+      .footer-links { gap: 20px; }
+      .footer-social { gap: 10px; }
+    }
+    
+    /* Small Mobile */
+    @media (max-width: 480px) {
+      .container{padding:0 16px}
+      header{padding:40px 12px 30px}
+      header h1{font-size:2rem}
+      .header-badges{margin-top:20px}
+      .nav-wrap{padding:8px;gap:2px}
+      nav a{padding:10px 12px;font-size:.8rem}
+      h2{font-size:1.5rem}
+      .card{padding:20px}
+      .item{padding:20px}
+      .tag{font-size:.75rem;padding:6px 10px}
+      .data-float{display: none}
+      #about p { padding: 20px 15px; }
+    }
+    
+    /* Large Screens */
+    @media (min-width: 1200px) {
+      header{padding:100px 20px 80px}
+      header h1{font-size:3.8rem}
+      .usp{font-size:1.3rem}
+      h2{font-size:2.4rem}
+      section{padding:100px 0}
+      .grid{grid-template-columns:repeat(auto-fit,minmax(350px,1fr));gap:28px}
+      .list{grid-template-columns:1fr 1fr}
+    }
+    
+    /* Hero calls to action */
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin-top: 30px;
+    }
+
+    .hero-cta .btn {
+      padding: 14px 24px;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      border-color: var(--border);
+      color: var(--ink);
+    }
+
+    .btn-ghost:hover {
+      background: var(--panel-strong);
+      border-color: var(--accent);
+      box-shadow: none;
+    }
+
+    /* Screenshot zoom */
+    .shot-open {
+      all: unset;
+      display: block;
+      width: 100%;
+      height: 100%;
+      cursor: zoom-in;
+      position: relative;
+    }
+
+    .shot-open:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: -2px;
+    }
+
+    .shot-hint {
+      position: absolute;
+      right: 10px;
+      bottom: 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+      border-radius: 8px;
+      background: rgba(4, 10, 20, .78);
+      color: #e5e7eb;
+      font-size: .75rem;
+      font-weight: 600;
+      opacity: 0;
+      transition: opacity .2s ease;
+    }
+
+    .shot-open:hover .shot-hint,
+    .shot-open:focus-visible .shot-hint { opacity: 1; }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 300;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      padding: 24px;
+      background: rgba(3, 8, 15, .94);
+      backdrop-filter: blur(6px);
+    }
+
+    .lightbox[hidden] { display: none; }
+
+    .lightbox img {
+      max-width: min(96vw, 1500px);
+      max-height: 80vh;
+      object-fit: contain;
+      border-radius: 12px;
+      box-shadow: 0 25px 60px rgba(0,0,0,.6);
+      background: #0b1220;
+    }
+
+    .lightbox-caption {
+      margin: 0;
+      color: var(--muted);
+      font-size: .9rem;
+      text-align: center;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--panel);
+      color: var(--ink);
+      font-size: 1.4rem;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .lightbox-close:hover { background: var(--panel-strong); }
+
+    @media (max-width: 900px) {
+      .shot-hint { opacity: .85; }
+    }
+
+    /* Compact mobile navigation */
+    .nav-bar { display: none; }
+    .nav-toggle { display: none; }
+
+    @media (max-width: 900px) {
+      .nav-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 9px 16px;
+      }
+      .nav-brand {
+        color: #e2e8f0;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 1rem;
+        letter-spacing: .2px;
+      }
+      .nav-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 42px;
+        height: 42px;
+        border-radius: 12px;
+        border: 1px solid var(--border);
+        background: var(--panel);
+        color: #e2e8f0;
+        font-size: 1.05rem;
+        cursor: pointer;
+        transition: background .25s ease, color .25s ease;
+      }
+      .nav-toggle:hover,
+      .nav-toggle:focus-visible { background: var(--panel-strong); }
+      nav .nav-wrap { display: none; }
+      nav.menu-open .nav-wrap {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 2px;
+        max-height: calc(100vh - 70px);
+        overflow-y: auto;
+        padding: 6px 10px 14px;
+      }
+      nav.menu-open .nav-wrap a {
+        width: 100%;
+        padding: 14px;
+        font-size: .95rem;
+      }
+      .project-body .pill { margin-left: -20px; margin-right: -20px; padding: 12px 20px 0; }
+      .project-stats { padding: 14px 20px; gap: 8px; }
+      .project-stats strong { font-size: .9rem; }
+      .project-stats span { font-size: .65rem; }
+    }
+
+    /* Desktop Hover States */
+    @media (hover: hover) {
+      .card:hover{transform:translateY(-15px) rotateX(8deg) scale(1.03)}
+      .item:hover{transform:translateY(-10px) scale(1.02)}
+      nav a:hover{transform:translateY(-3px) scale(1.05)}
+    }
+    
+    /* Accessibility */
+    @media (prefers-reduced-motion: reduce) {
+      .reveal{transition:opacity 0.3s ease}
+      .card, .item, .btn, nav a{transition:background 0.2s ease, transform 0.2s ease}
+      @keyframes pulse, float, rotate, backgroundShift, barGrow, textGlow, dataPoint, educationPulse, projectPulse, contactGlow {
+        from, to { transform: none; opacity: inherit; }
+      }
+      .badge{animation: none}
+      header::before{animation: none}
+      .data-float{animation: none}
+    }
+
+    /* High contrast mode support */
+    @media (prefers-contrast: high) {
+      :root {
+        --ink: #ffffff;
+        --muted: #cccccc;
+        --accent: #00ffff;
+        --bg-1: #000000;
+        --bg-2: #111111;
+        --border: rgba(255,255,255,0.3);
+      }
+    }
+
+    /* Print Styles */
+    @media print {
+      body { background: white; color: black; }
+      .data-float, .data-viz-header, #backToTop, .loading-overlay { display: none; }
+      nav { position: static; }
+      .card, .item { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Loading Overlay -->
+  <div class="loading-overlay" id="loadingOverlay">
+    <div class="loading-spinner"></div>
+  </div>
+
+  <!-- Floating Data Elements -->
+  <div class="data-float">SELECT * FROM insights</div>
+  <div class="data-float">COUNT(opportunities)</div>
+  <div class="data-float">AVG(performance) ↗</div>
+  <div class="data-float">SUM(value) = 💡</div>
+
+  <header class="reveal" id="top">
+    <!-- Data Visualization in Header -->
+    <div class="data-viz-header">
+      <div class="mini-chart">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+      </div>
+    </div>
+    
+    <div class="container">
+      <h1>Mahmoud Khalil</h1>
+      <p class="usp">Bridging accounting and data analysis — delivering accurate financial insights and actionable business decisions.</p>
+      
+      <div class="header-badges">
+        <span class="badge"><i class="fa-solid fa-briefcase"></i> Financial Services</span>
+        <span class="badge"><i class="fa-solid fa-file-excel"></i> Excel & Power BI</span>
+        <span class="badge"><i class="fa-solid fa-database"></i> SQL & Reporting</span>
+      </div>
+
+      <div class="hero-cta">
+        <a class="btn" href="#projects"><i class="fa-solid fa-folder-open"></i> See the projects</a>
+        <a class="btn btn-ghost" href="CV.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Download CV</a>
+      </div>
+    </div>
+  </header>
+
+  <nav id="siteNav">
+    <div class="nav-bar">
+      <a class="nav-brand" href="#top">Mahmoud Khalil</a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="nav-wrap" id="navMenu">
+      <a href="#about"><i class="fa-solid fa-user"></i> About</a>
+      <a href="#projects"><i class="fa-solid fa-folder-open"></i> Projects</a>
+      <a href="#skills"><i class="fa-solid fa-cogs"></i> Skills</a>
+      <a href="#experience"><i class="fa-solid fa-briefcase"></i> Experience</a>
+      <a href="#education"><i class="fa-solid fa-graduation-cap"></i> Education</a>
+      <a href="#certifications"><i class="fa-solid fa-certificate"></i> Certifications</a>
+      <a href="#services"><i class="fa-solid fa-handshake"></i> Offered Services</a>
+      <a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a>
+      <a href="CV.pdf" target="_blank"><i class="fa-solid fa-file-pdf"></i> CV</a>
+    </div>
+  </nav>
+
+  <section id="about" class="reveal">
+    <div class="container">
+      <h2><span>About Me</span></h2>
+      <p>
+        I've always been fascinated by how numbers can tell the story of a business. When I joined Mansoura University, I explored the basics of finance, and soon realized that numbers alone aren't enough — turning them into insights is what really matters.
+        That curiosity pushed me to learn tools like SQL, Python, and Excel (Power Query) to dive deeper into data and connect it with financial analysis.
+        During my CIB Summer Internship, I applied analytical and reporting skills to real banking operations and witnessed how data can guide decisions and create real impact.
+        Now, I'm combining my accounting foundation with data-driven tools to transform raw data into actionable financial insights. Every dataset has a story — and I'm passionate about bringing it to life.
+      </p>
+    </div>
+  </section>
+
+  <section id="projects" class="reveal">
+    <div class="container">
+      <h2><span>Projects</span></h2>
+      <div class="grid">
+        <article class="card project-card">
+          <figure class="project-shot">
+            <button class="shot-open" type="button" data-full="img/titanic-dashboard.webp" data-caption="Titanic Passenger Analysis: survival by gender, age, class and fare group">
+              <img src="img/titanic-dashboard.webp" width="1312" height="567" loading="lazy"
+                   alt="Excel dashboard analysing Titanic passengers: survival by gender, age band, class and fare group, with port distribution and average fare">
+              <span class="shot-hint"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i> Full size</span>
+            </button>
+          </figure>
+          <div class="project-stats">
+            <div><strong>1,000</strong><span>passengers</span></div>
+            <div><strong>49%</strong><span>survived</span></div>
+            <div><strong>38</strong><span>average age</span></div>
+          </div>
+          <div class="project-body">
+            <h3><i class="fa-solid fa-chart-column" aria-hidden="true"></i>Titanic Passenger Analysis</h3>
+            <p>Excel dashboard on survival patterns: gender split, age bands, passenger class, fare groups and port of embarkation, with slicers to read each pattern on its own.</p>
+            <div class="pill">
+              <span class="tag excel">Excel</span>
+              <span class="tag powerbi">Pivot Tables</span>
+              <span class="tag data-viz">Data Viz</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <figure class="project-shot">
+            <button class="shot-open" type="button" data-full="img/super-store-dashboard.webp" data-caption="Super Store Analysis for DEPI: sales, orders and regional performance">
+              <img src="img/super-store-dashboard.webp" width="1144" height="682" loading="lazy"
+                   alt="Super Store analysis dashboard for DEPI: total sales, orders, customers, sales by region and sub-category, delayed orders and sales over time">
+              <span class="shot-hint"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i> Full size</span>
+            </button>
+          </figure>
+          <div class="project-stats">
+            <div><strong>2.26M</strong><span>sales</span></div>
+            <div><strong>4,922</strong><span>orders</span></div>
+            <div><strong>793</strong><span>customers</span></div>
+          </div>
+          <div class="project-body">
+            <h3><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>Super Store Analysis For DEPI</h3>
+            <p>Business intelligence dashboard for a multi-region store: sales by region and sub-category, a delayed-orders split, and the sales trend from 2015 to 2018.</p>
+            <div class="pill">
+              <span class="tag excel">Excel</span>
+              <span class="tag powerbi">Power BI</span>
+              <span class="tag sql">SQL</span>
+              <span class="tag data-viz">KPI Tracking</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <figure class="project-shot">
+            <button class="shot-open" type="button" data-full="img/pharma-bridge.webp" data-caption="Pharma Bridge: Odoo 19 ERP for a pharmaceutical distributor">
+              <img src="img/pharma-bridge.webp" width="1440" height="810" loading="lazy"
+                   alt="Pharma Bridge summary: an Odoo 19 ERP for a pharmaceutical distributor, from purchase and quality control to FEFO delivery and invoicing">
+              <span class="shot-hint"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i> Full size</span>
+            </button>
+          </figure>
+          <div class="project-stats">
+            <div><strong>54</strong><span>lots tracked</span></div>
+            <div><strong>946</strong><span>units in stock</span></div>
+            <div><strong>131,277</strong><span>EGP stock value</span></div>
+          </div>
+          <div class="project-body">
+            <h3><i class="fa-solid fa-pills" aria-hidden="true"></i>Pharma Bridge: Odoo 19 ERP</h3>
+            <p>ERP for a pharmaceutical distributor on Odoo 19: FEFO by removal date, 3-step receipt with quality control, landed cost, and profit per pharmacy. DEPI graduation project, team of four.</p>
+            <div class="pill">
+              <span class="tag">Odoo 19</span>
+              <span class="tag">Inventory &amp; FEFO</span>
+              <span class="tag">Purchase</span>
+              <span class="tag">Accounting</span>
+            </div>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/Mahmoudwiw/pharma-bridge" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> Repository</a>
+              <a class="project-link" href="https://github.com/Mahmoudwiw/pharma-bridge/raw/main/video/Purchase-Cycle-Odoo.mp4" target="_blank" rel="noopener"><i class="fa-solid fa-play" aria-hidden="true"></i> Demo video</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="reveal">
+    <div class="container">
+      <h2><span>Technical Skills</span></h2>
+      <div class="grid">
+        <div class="card skill-card" data-skill="90">
+          <h3><i class="fa-solid fa-calculator"></i> Financial Analysis</h3>
+          <p>Advanced accounting principles, variance analysis, financial reconciliation, budgeting, and comprehensive financial modeling for business insights.</p>
+          <div class="skill-progress"></div>
+        </div>
+        <div class="card skill-card" data-skill="85">
+          <h3><i class="fa-solid fa-file-excel"></i> Excel (Advanced)</h3>
+          <p>Expert-level Excel with Pivot Tables, complex formulas, Power Query, VBA automation, and dynamic dashboard creation. MOS Excel Certified.</p>
+          <div class="skill-progress"></div>
+        </div>
+        <div class="card skill-card" data-skill="80">
+          <h3><i class="fa-solid fa-database"></i> Power BI & SQL</h3>
+          <p>Data extraction, transformation, advanced DAX measures, interactive visualizations, and database querying for comprehensive reporting.</p>
+          <div class="skill-progress"></div>
+        </div>
+        <div class="card skill-card" data-skill="75">
+          <h3><i class="fa-solid fa-chart-line"></i> Data Visualization</h3>
+          <p>Creating compelling, interactive dashboards with clear KPI representation, trend analysis, and actionable business intelligence.</p>
+          <div class="skill-progress"></div>
+        </div>
+        <div class="card skill-card" data-skill="70">
+          <h3><i class="fa-solid fa-people-group"></i> Business Tools</h3>
+          <p>Microsoft Office Suite mastery, project management, cross-functional collaboration, and effective business communication.</p>
+          <div class="skill-progress"></div>
+        </div>
+        <div class="card skill-card" data-skill="65">
+          <h3><i class="fa-solid fa-language"></i> Languages</h3>
+          <p>Arabic (Native), English (B2 Proficient) - enabling effective communication in international business environments.</p>
+          <div class="skill-progress"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="reveal">
+    <div class="container">
+      <h2><span>Professional Experience</span></h2>
+      <div class="list">
+        <div class="item">
+          <h3>CIB Egypt – Summer Internship</h3>
+          <div class="meta">Financial Services • Banking Operations</div>
+          <ul>
+            <li>Completed comprehensive rotation across onboarding, compliance, and financial services operations departments</li>
+            <li>Processed daily banking transactions with 100% accuracy, ensuring regulatory compliance and customer satisfaction</li>
+            <li>Supported KYC/AML verification processes and handled complex client inquiries with professional expertise</li>
+            <li>Collaborated with cross-functional teams to streamline operational workflows and improve efficiency</li>
+          </ul>
+        </div>
+        <div class="item">
+          <h3>Work Egypt – Recruitment Assistant</h3>
+          <div class="meta">Human Resources • Talent Acquisition</div>
+          <ul>
+            <li>Reviewed and evaluated 100+ candidate applications, coordinating interviews across multiple departments</li>
+            <li>Organized and digitized applicant records, improving database efficiency by 40% and enhancing data accessibility</li>
+            <li>Assisted in developing recruitment strategies and candidate assessment criteria for various positions</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="reveal">
+    <div class="container">
+      <h2><span>Education</span></h2>
+      <div class="grid">
+        <div class="card education-card">
+          <div class="education-icon">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <h3>Faculty of Commerce (English Section)</h3>
+          <div class="university">Mansoura University</div>
+          <div class="degree">Bachelor of Commerce in Accounting</div>
+          <p>Comprehensive study of accounting principles with specialized focus on financial reporting, cost accounting, and business analytics. Developed strong analytical thinking and problem-solving skills through rigorous coursework in financial analysis, auditing, and data-driven decision making.</p>
+          <div class="pill">
+            <span class="tag">Accounting Principles</span>
+            <span class="tag sql">Financial Analysis</span>
+            <span class="tag data-viz">Business Analytics</span>
+            <span class="tag">Cost Management</span>
+          </div>
+          <div class="education-decoration"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications" class="reveal">
+    <div class="container">
+      <h2><span>Certifications & Training</span></h2>
+      <div class="grid">
+        <div class="card cert-card">
+          <div class="cert-icon"><i class="fa-solid fa-crown"></i></div>
+          <h3>Aspire Leaders Program</h3>
+          <div class="meta">Aspire Institute</div>
+          <p>Comprehensive leadership development program focusing on strategic thinking, team management, and organizational leadership skills.</p>
+        </div>
+        <div class="card cert-card">
+          <div class="cert-icon"><i class="fa-solid fa-building-columns"></i></div>
+          <h3>Emerging Talents for Future Workplace</h3>
+          <div class="meta">Commercial International Bank (CIB)</div>
+          <p>Intensive training in banking operations, customer service excellence, advanced Excel applications, and professional soft skills development.</p>
+        </div>
+        <div class="card cert-card">
+          <div class="cert-icon"><i class="fa-solid fa-users"></i></div>
+          <h3>Human-Centric Interpersonal Skills</h3>
+          <div class="meta">Frankfurt School of Finance & Management</div>
+          <p>Advanced training in workplace communication, emotional intelligence, empathy-driven leadership, and collaborative management practices.</p>
+        </div>
+        <div class="card cert-card">
+          <div class="cert-icon"><i class="fa-solid fa-tasks"></i></div>
+          <h3>Project Management Training</h3>
+          <div class="meta">PMI × INJAZ Al-Arab</div>
+          <p>Professional project management methodologies including resource planning, timeline management, risk assessment, and stakeholder communication.</p>
+        </div>
+        <div class="card cert-card">
+          <div class="cert-icon"><i class="fa-solid fa-handshake"></i></div>
+          <h3>Professional Soft Skills Development</h3>
+          <div class="meta">Egyptian Banking Institute</div>
+          <p>Comprehensive soft skills training covering business communication, teamwork dynamics, professional etiquette, and client relationship management.</p>
+        </div>
+        <div class="card cert-card">
+          <div class="cert-icon"><i class="fa-solid fa-file-excel"></i></div>
+          <h3>Microsoft Office Specialist (MOS) - Excel</h3>
+          <div class="meta">Microsoft Certification</div>
+          <p>Official Microsoft certification demonstrating advanced proficiency in Excel functions, data analysis tools, pivot tables, and spreadsheet formatting.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="reveal">
+    <div class="container">
+      <h2><span>Offered Services – Data Analysis</span></h2>
+      <div class="grid">
+        <div class="card">
+          <h3><i class="fa-solid fa-broom"></i> Data Cleaning & Preprocessing</h3>
+          <p>Transform raw data into clean, organized datasets ready for analysis.</p>
+          <div class="pill">
+            <span class="tag excel">Excel</span>
+            <span class="tag sql">SQL</span>
+            <span class="tag">Data Prep</span>
+          </div>
+          <div class="data-point" style="top: 10px; right: 80px;"></div>
+          <div class="data-point" style="top: 25px; right: 95px;"></div>
+        </div>
+        <div class="card">
+          <h3><i class="fa-solid fa-chart-mixed"></i> Data Visualization & Dashboards</h3>
+          <p>Create interactive charts and dashboards using Excel, Power BI, and Tableau to help businesses understand their data at a glance.</p>
+          <div class="pill">
+            <span class="tag powerbi">Power BI</span>
+            <span class="tag excel">Excel</span>
+            <span class="tag data-viz">Tableau</span>
+            <span class="tag">Dashboards</span>
+          </div>
+          <div class="data-point" style="top: 15px; right: 70px;"></div>
+          <div class="data-point" style="top: 30px; right: 110px;"></div>
+        </div>
+        <div class="card">
+          <h3><i class="fa-solid fa-chart-line"></i> Statistical Analysis & Insights</h3>
+          <p>Analyze data trends, patterns, and correlations to support informed decision-making.</p>
+          <div class="pill">
+            <span class="tag data-viz">Stats</span>
+            <span class="tag sql">Insights</span>
+            <span class="tag">Trends</span>
+          </div>
+          <div class="data-point" style="top: 10px; right: 80px;"></div>
+          <div class="data-point" style="top: 25px; right: 95px;"></div>
+        </div>
+        <div class="card">
+          <h3><i class="fa-solid fa-database"></i> SQL & Database Management</h3>
+          <p>Extract, query, and manage data efficiently using SQL databases.</p>
+          <div class="pill">
+            <span class="tag sql">SQL</span>
+            <span class="tag">Database</span>
+            <span class="tag">Query</span>
+          </div>
+          <div class="data-point" style="top: 15px; right: 70px;"></div>
+          <div class="data-point" style="top: 30px; right: 110px;"></div>
+        </div>
+        <div class="card">
+          <h3><i class="fa-solid fa-file-invoice-dollar"></i> Reporting & Financial Analysis</h3>
+          <p>Generate clear and actionable reports for financial or operational decision-making.</p>
+          <div class="pill">
+            <span class="tag excel">Excel</span>
+            <span class="tag powerbi">Power BI</span>
+            <span class="tag">Financial</span>
+            <span class="tag">Reporting</span>
+          </div>
+          <div class="data-point" style="top: 10px; right: 80px;"></div>
+          <div class="data-point" style="top: 25px; right: 95px;"></div>
+        </div>
+        <div class="card">
+          <h3><i class="fa-solid fa-crystal-ball"></i> Predictive Analytics & Forecasting</h3>
+          <p>Use historical data to forecast trends and help businesses plan strategically.</p>
+          <div class="pill">
+            <span class="tag data-viz">Forecasting</span>
+            <span class="tag excel">Excel</span>
+            <span class="tag">Trends</span>
+            <span class="tag">Planning</span>
+          </div>
+          <div class="data-point" style="top: 15px; right: 70px;"></div>
+          <div class="data-point" style="top: 30px; right: 110px;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="reveal">
+    <div class="container">
+      <h2><span>Get In Touch</span></h2>
+      <p style="text-align: center; color: var(--muted); margin-bottom: 20px;">
+        Ready to transform your data into actionable insights? Let's collaborate on your next project.
+      </p>
+      <div class="contact-buttons">
+        <a class="btn" href="mailto:Mahmoud.a.elmetwally@gmail.com">
+          <i class="fa-solid fa-envelope"></i> Email Me
+        </a>
+        <a class="btn" href="tel:01286069577">
+          <i class="fa-solid fa-phone"></i> Call Now
+        </a>
+        <a class="btn" href="https://www.linkedin.com/in/mahmoud-khalill" target="_blank">
+          <i class="fa-brands fa-linkedin"></i> LinkedIn
+        </a>
+        <a class="btn" href="https://wa.me/201286069577" target="_blank">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-social">
+        <a href="mailto:Mahmoud.a.elmetwally@gmail.com" title="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/mahmoud-khalill" target="_blank" title="LinkedIn">
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+        <a href="tel:01286069577" title="Phone">
+          <i class="fa-solid fa-phone"></i>
+        </a>
+      </div>
+      <p>© 2026 Mahmoud Khalil. All Rights Reserved. | Crafted with passion for data excellence.</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project screenshot" hidden>
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close screenshot">&times;</button>
+    <img id="lightboxImg" src="" alt="">
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+
+  <button id="backToTop" title="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script>
+    // Loading Screen
+    window.addEventListener('load', () => {
+      const loadingOverlay = document.getElementById('loadingOverlay');
+      setTimeout(() => {
+        loadingOverlay.style.opacity = '0';
+        setTimeout(() => {
+          loadingOverlay.style.display = 'none';
+        }, 500);
+      }, 1000);
+    });
+
+    // Enhanced Intersection Observer for scroll animations
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Back to top functionality with enhanced animation
+    const backToTop = document.getElementById('backToTop');
+    let scrollTimer = null;
+
+    window.addEventListener('scroll', () => {
+      if (scrollTimer !== null) {
+        clearTimeout(scrollTimer);
+      }
+      
+      scrollTimer = setTimeout(() => {
+        backToTop.style.display = window.scrollY > 300 ? 'inline-flex' : 'none';
+      }, 50);
+    }, { passive: true });
+
+    backToTop.addEventListener('click', () => {
+      window.scrollTo({ 
+        top: 0, 
+        behavior: 'smooth' 
+      });
+    });
+
+    // Smooth scrolling for navigation links
+    document.querySelectorAll('nav a[href^="#"]').forEach(link => {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          const navHeight = document.querySelector('nav').offsetHeight;
+          const targetPosition = target.offsetTop - navHeight;
+          
+          window.scrollTo({ 
+            top: targetPosition, 
+            behavior: 'smooth' 
+          });
+        }
+      });
+    });
+
+    // Screenshot lightbox
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    const lightboxClose = document.getElementById('lightboxClose');
+    const closeLightbox = () => {
+      if (!lightbox || lightbox.hidden) return;
+      lightbox.hidden = true;
+      lightboxImg.src = '';
+      document.body.style.overflow = '';
+    };
+    const openLightbox = (src, caption, alt) => {
+      if (!lightbox) return;
+      lightboxImg.src = src;
+      lightboxImg.alt = alt || caption || '';
+      lightboxCaption.textContent = caption || '';
+      lightbox.hidden = false;
+      document.body.style.overflow = 'hidden';
+      lightboxClose.focus();
+    };
+    document.querySelectorAll('.shot-open').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const img = btn.querySelector('img');
+        openLightbox(btn.dataset.full, btn.dataset.caption, img ? img.alt : '');
+      });
+    });
+    if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+    if (lightbox) lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+    window.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLightbox(); });
+
+    // Compact mobile navigation
+    const siteNav = document.getElementById('siteNav');
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+    const setMenu = (open) => {
+      if (!siteNav || !navToggle) return;
+      siteNav.classList.toggle('menu-open', open);
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      navToggle.innerHTML = open
+        ? '<i class="fa-solid fa-xmark" aria-hidden="true"></i>'
+        : '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+    };
+    if (navToggle) {
+      navToggle.addEventListener('click', () => setMenu(!siteNav.classList.contains('menu-open')));
+    }
+    if (navMenu) {
+      navMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+    }
+    window.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
+    window.addEventListener('resize', () => { if (window.innerWidth > 900) setMenu(false); });
+
+    // Enhanced loading states with progressive reveal
+    window.addEventListener('load', () => {
+      document.body.classList.add('loaded');
+      
+      // Add staggered animation to navigation items
+      const navItems = document.querySelectorAll('nav a');
+      navItems.forEach((item, index) => {
+        setTimeout(() => {
+          item.style.transform = 'translateY(0)';
+          item.style.opacity = '1';
+        }, index * 100);
+      });
+    });
+
+    // Parallax effect for floating elements (if motion is not reduced)
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      window.addEventListener('scroll', () => {
+        const scrolled = window.pageYOffset;
+        const parallax = scrolled * 0.5;
+        
+        document.querySelectorAll('.data-float').forEach((el, index) => {
+          const speed = 0.5 + (index * 0.1);
+          el.style.transform = `translateY(${parallax * speed}px) rotate(${scrolled * 0.01}deg)`;
+        });
+      }, { passive: true });
+    }
+
+    // Dynamic skill progress animation
+    const skillCards = document.querySelectorAll('.skill-card');
+    skillCards.forEach(card => {
+      const skillLevel = card.getAttribute('data-skill');
+      
+      card.addEventListener('mouseenter', () => {
+        card.style.setProperty('--skill-width', skillLevel + '%');
+      });
+    });
+
+    // Enhanced typing effect for main heading
+    function typeWriter(element, text, speed = 100) {
+      let i = 0;
+      element.innerHTML = '';
+      
+      function type() {
+        if (i < text.length) {
+          element.innerHTML += text.charAt(i);
+          i++;
+          setTimeout(type, speed);
+        }
+      }
+      type();
+    }
+
+    // Initialize typing effect after load
+    setTimeout(() => {
+      const heading = document.querySelector('header h1');
+      if (heading) {
+        const originalText = heading.textContent;
+        typeWriter(heading, originalText, 150);
+      }
+    }, 1500);
+
+    // Add click effect to cards
+    document.querySelectorAll('.card, .item').forEach(card => {
+      card.addEventListener('click', function(e) {
+        // Create ripple effect
+        const ripple = document.createElement('div');
+        const rect = this.getBoundingClientRect();
+        const size = Math.max(rect.width, rect.height);
+        
+        ripple.style.cssText = `
+          position: absolute;
+          border-radius: 50%;
+          background: rgba(20,184,166,0.3);
+          width: ${size}px;
+          height: ${size}px;
+          left: ${e.clientX - rect.left - size/2}px;
+          top: ${e.clientY - rect.top - size/2}px;
+          animation: ripple 0.6s ease-out;
+          pointer-events: none;
+          z-index: 100;
+        `;
+        
+        this.style.position = 'relative';
+        this.appendChild(ripple);
+        
+        setTimeout(() => {
+          ripple.remove();
+        }, 600);
+      });
+    });
+
+    // Add ripple animation styles
+    const style = document.createElement('style');
+    style.textContent = `
+      @keyframes ripple {
+        from {
+          transform: scale(0);
+          opacity: 0.8;
+        }
+        to {
+          transform: scale(1);
+          opacity: 0;
+        }
+      }
+    `;
+    document.head.appendChild(style);
+
+    // Performance optimization: Debounced resize handler
+    let resizeTimer;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => {
+        // Recalculate any position-dependent elements
+        console.log('Layout recalculated');
+      }, 250);
+    });
+
+    // Keyboard navigation support
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Tab') {
+        document.body.classList.add('keyboard-nav');
+      }
+    });
+
+    document.addEventListener('mousedown', () => {
+      document.body.classList.remove('keyboard-nav');
+    });
+
+    // Add focus styles for keyboard navigation
+    const keyboardStyles = document.createElement('style');
+    keyboardStyles.textContent = `
+      .keyboard-nav .card:focus,
+      .keyboard-nav .btn:focus,
+      .keyboard-nav nav a:focus {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+      }
+    `;
+    document.head.appendChild(keyboardStyles);
+
+    // Enhanced error handling for images and external resources
+    document.querySelectorAll('img').forEach(img => {
+      img.addEventListener('error', function() {
+        this.style.display = 'none';
+      });
+    });
+
+    // Add custom cursor for interactive elements
+    document.querySelectorAll('.card, .btn, nav a, .badge').forEach(element => {
+      element.style.cursor = 'pointer';
+    });
+
+    // Console welcome message
+    console.log(`
+      🚀 Welcome to Mahmoud Khalil's Portfolio!
+      📊 Built with passion for data and design
+      💼 Ready for your next data challenge
+      📧 Contact: Mahmoud.a.elmetwally@gmail.com
+    `);
+
+    // Add performance monitoring
+    window.addEventListener('load', () => {
+      const loadTime = performance.now();
+      console.log(`⚡ Portfolio loaded in ${Math.round(loadTime)}ms`);
+    });
+  </script>
+</body>
+</html>
